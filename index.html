@@ -535,6 +535,113 @@
     </div>
   </div>
 
+
+  <!-- ═══════════════════════════════════════════════════
+       4P3X SMART PORTFOLIO GUIDE™
+       Static interactive tour — not a chatbot.
+       No backend. No AI API. No data collection.
+  ══════════════════════════════════════════════════════ -->
+
+  <!-- Minimized pill (shown when guide is minimized) -->
+  <button id="guidePill" class="guide-pill hidden" aria-label="Open 4P3X Smart Portfolio Guide">
+    <span class="guide-pill-dot" aria-hidden="true"></span>
+    <span>4P3X Guide</span>
+  </button>
+
+  <!-- Main guide panel -->
+  <aside id="guidePanel" class="guide-panel" role="complementary"
+         aria-label="4P3X Smart Portfolio Guide"
+         aria-live="polite">
+
+    <!-- Header -->
+    <div class="guide-header">
+      <div class="guide-header-left">
+        <span class="guide-pulse" aria-hidden="true"></span>
+        <div>
+          <div class="guide-label">4P3X Smart Portfolio Guide™</div>
+          <div class="guide-sublabel">Static interactive tour · Not a chatbot</div>
+        </div>
+      </div>
+      <div class="guide-header-controls">
+        <button class="guide-ctrl-btn" id="guideMinimizeBtn" aria-label="Minimize guide" title="Minimize">&#8212;</button>
+        <button class="guide-ctrl-btn guide-ctrl-close" id="guideCloseBtn" aria-label="Close guide" title="Close">✕</button>
+      </div>
+    </div>
+
+    <!-- Body -->
+    <div class="guide-body" id="guideBody">
+
+      <!-- STATE: Welcome -->
+      <div class="guide-state" id="stateWelcome">
+        <p class="guide-message">
+          Welcome to the <strong>4P3X Verse</strong>. I'm your Smart Portfolio Guide — not a chatbot, just an interactive guide to help you explore Ciaran&nbsp;/ Kyzel Kreates' AI systems, flagship products, architecture, and skill stack.
+        </p>
+        <p class="guide-disclaimer">
+          This guide is a static interactive tour. It does not collect messages, does not use a backend, and does not call live AI APIs.
+        </p>
+        <div class="guide-actions">
+          <button class="gbtn gbtn-primary" id="startTourBtn">Start Guided Tour</button>
+          <button class="gbtn gbtn-secondary" id="showExploreBtn">Explore Sections</button>
+        </div>
+      </div>
+
+      <!-- STATE: Tour -->
+      <div class="guide-state hidden" id="stateTour">
+        <div class="guide-tour-progress">
+          <span class="guide-step-label" id="tourStepLabel">Step 1 of 6</span>
+          <div class="guide-progress-bar">
+            <div class="guide-progress-fill" id="tourProgressFill" style="width:16.6%"></div>
+          </div>
+        </div>
+        <p class="guide-message" id="tourMessage"></p>
+        <div class="guide-actions guide-actions-row">
+          <button class="gbtn gbtn-ghost" id="tourBackBtn" disabled>&#8592; Back</button>
+          <button class="gbtn gbtn-primary" id="tourNextBtn">Next &#8594;</button>
+        </div>
+        <div class="guide-actions guide-mt">
+          <button class="gbtn gbtn-text" id="tourSkipBtn">Skip tour</button>
+        </div>
+      </div>
+
+      <!-- STATE: Tour End -->
+      <div class="guide-state hidden" id="stateTourEnd">
+        <p class="guide-message">
+          ✦ You've completed the portfolio guide. You can reset the guide, explore sections, or close this panel.
+        </p>
+        <div class="guide-actions">
+          <button class="gbtn gbtn-primary" id="endExploreBtn">Explore Sections</button>
+          <button class="gbtn gbtn-secondary" id="endResetBtn">Reset Guide</button>
+        </div>
+      </div>
+
+      <!-- STATE: Explore -->
+      <div class="guide-state hidden" id="stateExplore">
+        <p class="guide-message guide-message-sm">Jump to any section or project:</p>
+        <div class="guide-explore-grid">
+          <button class="gbtn gbtn-explore" data-action="ecosystem">&#9670; Main Ecosystem</button>
+          <button class="gbtn gbtn-explore" data-action="projects">&#9670; Flagship Projects</button>
+          <button class="gbtn gbtn-explore" data-action="skills">&#9670; Skill Stack</button>
+          <button class="gbtn gbtn-explore" data-action="architecture">&#9670; Architecture Map</button>
+          <button class="gbtn gbtn-explore" data-action="contact">&#9670; Contact</button>
+          <button class="gbtn gbtn-explore" data-action="rescue">&#9670; Project Rescue OS</button>
+          <button class="gbtn gbtn-explore" data-action="bigv">&#9670; Big V's Best Routes</button>
+          <button class="gbtn gbtn-explore" data-action="quantum">&#9670; Quantum Compliance OS</button>
+          <button class="gbtn gbtn-explore" data-action="fourpaws">&#9670; Four Paws Academy</button>
+        </div>
+        <div class="guide-actions guide-mt">
+          <button class="gbtn gbtn-text" id="exploreBackBtn">&#8592; Back to start</button>
+        </div>
+      </div>
+
+    </div><!-- /guide-body -->
+
+    <!-- Footer -->
+    <div class="guide-footer">
+      <button class="gbtn gbtn-text guide-reset-btn" id="guideResetBtn" aria-label="Reset guide to beginning">&#8635; Reset guide</button>
+    </div>
+
+  </aside>
+
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>

@@ -3,4 +3,6 @@
 
 import './styles.css';
 import './styles2.css';
+import './guide.css';
 import './script.js';
+import './guide.js';

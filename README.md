@@ -86,6 +86,42 @@ vercel --prod
 - **Handle:** @kyzelkreates
 - **Email:** kyzelkreates@gmail.com
 
+
+## 4P3X Smart Portfolio Guide™
+
+The portfolio includes an interactive guided-tour overlay called the **4P3X Smart Portfolio Guide™**.
+
+**What it is:**
+- A static, scripted interactive tour overlay
+- A section-aware guided experience with quick-navigate buttons
+- A floating glassmorphism panel that sits over the portfolio without obscuring it
+
+**What it is NOT:**
+- Not a chatbot
+- Not a live AI assistant
+- Not connected to any backend or AI API
+- Does not collect, store, or transmit any visitor data
+
+**Features:**
+- 6-step guided tour with progress bar
+- Quick-explore section jump buttons (ecosystem, projects, skills, architecture, contact)
+- Quick project focus: Project Rescue OS, Big V's Best Routes, Quantum Compliance OS, Four Paws Academy
+- Section highlighting on scroll
+- Minimizable to a floating pill
+- Fully closable (persists closed state via localStorage)
+- Resettable at any time
+- Mobile responsive (full-width bottom sheet on mobile)
+- Keyboard accessible (Escape to minimize, aria-labels on all controls)
+
+**Storage:** Uses `localStorage` key `4p3x_guide_state` to remember minimized/closed/step state.
+Only stores `{ isClosed, isMinimized, currentStep }` — no personal data.
+
+**Files added:**
+- `src/guide.css` — all guide panel styles
+- `src/guide.js` — all guide logic (tour, explore, state, scroll, highlight)
+- HTML injected into `index.html` before `</body>`
+- `src/main.js` updated to import guide files
+
 ---
 
 *Static frontend only — no backend, no API dependencies.*
