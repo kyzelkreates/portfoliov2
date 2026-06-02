@@ -1,0 +1,22 @@
+{
+  "name": "4p3x-verse-portfolio",
+  "version": "2.0.0",
+  "description": "4P3X Verse Portfolio — Powered by 4P3X Intelligent AI — Created by Kyzel Kreates",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  },
+  "keywords": [
+    "portfolio",
+    "4p3x",
+    "kyzel-kreates",
+    "ai-product-architecture"
+  ],
+  "author": "Ciaran Matthew Kelly / Kyzel Kreates <kyzelkreates@gmail.com>",
+  "license": "UNLICENSED"
+}
