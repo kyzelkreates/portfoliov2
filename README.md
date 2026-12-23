@@ -84,7 +84,7 @@ vercel --prod
 - **Full Name:** Ciaran Matthew Kelly
 - **Creative Identity:** Kyzel Kreates
 - **Handle:** @kyzelkreates
-- **Email:** kyzelkreates@gmail.com
+- **Email:** contact@kyzelkreates.co.uk
 
 
 ## 4P3X Smart Portfolio Guide™
