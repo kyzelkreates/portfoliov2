@@ -451,7 +451,7 @@ if (navToggle && mainNav) {
 ──────────────────────────────────────────────────── */
 if (copyBtn && copyConfirm) {
   copyBtn.addEventListener('click', () => {
-    const email = 'kyzelkreates@gmail.com';
+    const email = 'contact@kyzelkreates.co.uk';
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(email).then(showCopyConfirm).catch(() => fallbackCopy(email));
     } else {
